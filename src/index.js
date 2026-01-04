@@ -1,14 +1,28 @@
-import React from 'react';
-import ReactDOM from 'react-dom/client';
-import './index.css';
-import App from './App';
-import reportWebVitals from './reportWebVitals';
+import ReactDOM from "react-dom/client";
+import reportWebVitals from "./reportWebVitals";
+import { BrowserRouter, Route, Routes } from "react-router-dom";
+import Login from "./pages/Login";
+import Register from "./pages/Register";
+import { Client } from "./pages/HomePage/Client";
+import Admin from "./pages/Admin";
+import Onboarding from "./pages/Onboarding";
+import Interpreter from "./pages/HomePage/Interpreter";
+import { WebSocketProvider } from "./context/CallContext";
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
+const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
+  <BrowserRouter>
+    <WebSocketProvider>
+      <Routes>
+        <Route path="/" element={<Onboarding />} />
+        <Route path="/register" element={<Register />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/interpreter" element={<Interpreter />} />
+        <Route path="/client" element={<Client />} />
+        <Route path="/admin" element={<Admin />} />
+      </Routes>
+    </WebSocketProvider>
+  </BrowserRouter>
 );
 
 // If you want to start measuring performance in your app, pass a function

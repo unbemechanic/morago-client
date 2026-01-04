@@ -1,0 +1,134 @@
+.incoming-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  z-index: 1000;
+}
+
+.incoming-modal {
+  width: 100%;
+  max-width: 600px;
+  background: #ffffff;
+  border-radius: 20px 20px 0 0;
+  overflow: hidden;
+  animation: slideUp 0.25s ease-out;
+}
+
+/* Header */
+.incoming-header {
+  background: #1f2937;
+  padding: 18px;
+  text-align: center;
+}
+
+.incoming-brand {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Content */
+.incoming-content {
+  padding: 20px;
+}
+
+.incoming-title {
+  color: #2e7d32;
+  margin-bottom: 4px;
+}
+
+.incoming-subject {
+  color: #9ca3af;
+  margin-bottom: 16px;
+}
+
+.caller-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.caller-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.caller-info strong {
+  display: block;
+}
+
+.caller-meta {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+/* Stats */
+.call-stats {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.stat-value {
+  font-weight: 600;
+}
+
+/* Reminder */
+.reminder h4 {
+  margin-bottom: 8px;
+}
+
+.reminder ol {
+  padding-left: 18px;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+/* Actions */
+.incoming-actions {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.accept-btn {
+  background: #6cbc3c;
+  color: #ffffff;
+  border: none;
+  padding: 14px;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.decline-btn {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  padding: 14px;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
